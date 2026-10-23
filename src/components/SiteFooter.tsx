@@ -51,6 +51,9 @@ const SiteFooter = ({ language, onNavigate }: SiteFooterProps) => {
             </li>
           </ul>
         </nav>
+        <p className="mt-6 text-sm text-white/70">
+          Web: <a href="https://amat.plus" target="_blank" rel="noopener" className="text-white/70 hover:text-gold transition-colors">AMAT plus s.r.o.</a>
+        </p>
       </div>
     </footer>
   );
