@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { checkDist } from './seo-check.mjs';
 
 const DIST = path.resolve('dist');
 const SERVER_ENTRY = path.resolve('dist-server/entry-server.js');
@@ -169,3 +170,9 @@ ${faq.map((i) => `- ${i.q} ${i.a}`).join('\n')}
 fs.writeFileSync(path.join(DIST, 'llms.txt'), llms);
 
 console.log('[prerender] hotovo: 5 stránek, admin.html, 404.html, sitemap.xml, llms.txt');
+
+// SEO/GEO kontrola podľa okprofiokna.sk: dĺžky title/description, 1× H1, canonical, og:*, JSON-LD, robots (9 AI robotov), sitemap, llms.txt
+checkDist(DIST, {
+  siteUrl: SITE_URL,
+  pages: ROUTES.map((r) => [r.path, outFile(r.path)]),
+});

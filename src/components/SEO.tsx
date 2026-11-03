@@ -22,7 +22,7 @@ const SEO = ({ title, description, canonicalUrl, keywords, ogImage, structuredDa
       <title>{title}</title>
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
-      <meta name="robots" content="index, follow, max-image-preview:large" />
+      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
       <link rel="canonical" href={canonicalUrl} />
 
       <meta property="og:type" content="website" />

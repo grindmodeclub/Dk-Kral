@@ -94,7 +94,7 @@ const Process = ({ language, onNavigate }: ProcessProps) => {
 
   const seoContent = {
     title: {
-      cs: 'Průběh léčby u zubaře Hradec Králové | Jak ošetření probíhá | DK KRÁL',
+      cs: 'Průběh léčby u zubaře Hradec Králové | DK KRÁL',
       en: 'Dental Treatment Process Hradec Králové | How It Works | DK KRÁL',
     },
     description: {

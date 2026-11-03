@@ -191,7 +191,7 @@ const Pricing = ({ language, targetSectionId, onClearTargetSection, onNavigate }
       en: 'Dentist Price List Hradec Králové | Transparent Pricing | DK KRÁL',
     },
     description: {
-      cs: 'Ceník zubaře DK KRÁL v Hradci Králové: dentální hygiena, zubní implantáty, bělení zubů, výplně, fazety a korunky. Výkony hrazené pojišťovnou jsou v ceníku označené.',
+      cs: 'Ceník zubaře DK KRÁL v Hradci Králové: dentální hygiena, implantáty, bělení zubů, výplně, fazety a korunky. Výkony hrazené pojišťovnou jsou označené.',
       en: 'Price list of DK KRÁL dentist in Hradec Králové: dental hygiene, dental implants, teeth whitening, fillings, veneers and crowns. Treatments covered by insurance are marked.',
     },
     keywords: {
