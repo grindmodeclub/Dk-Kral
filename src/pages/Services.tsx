@@ -112,11 +112,11 @@ const Services = ({ language, onNavigate }: ServicesProps) => {
 
   const seoContent = {
     title: {
-      cs: 'Zubní služby Hradec Králové | Implantáty, Dentální hygiena, Bělení | DK KRÁL',
+      cs: 'Zubní služby Hradec Králové | Implantáty, Hygiena | DK KRÁL',
       en: 'Dental Services Hradec Králové | Implants, Hygiene, Whitening | DK KRÁL',
     },
     description: {
-      cs: 'Služby zubaře DK KRÁL v Hradci Králové: dentální hygiena GBT, zubní implantáty, bělení zubů, endodoncie, fazety a korunky, extrakce. Resslova 745/5, tel. +420 770 600 076.',
+      cs: 'Služby zubaře DK KRÁL v Hradci Králové: dentální hygiena GBT, implantáty, bělení zubů, endodoncie, fazety a korunky, extrakce. Tel. +420 770 600 076.',
       en: 'Dental clinic DK KRÁL offers: GBT dental hygiene, implants, teeth whitening, endodontics, veneers and crowns. Painless treatment, centre of Hradec Králové.',
     },
     keywords: {
